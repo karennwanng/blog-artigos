@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "titulo": "Quem sou eu: de auxiliar fiscal a desenvolvedora frontend",
+        "autor": "Karen Wang",
+        "data": "2026-12-10",
+        "conteudo": "Comecei como recepcionista em um escritório de contabilidade e atuei como auxiliar fiscal, até iniciar minha transição para a programação. Hoje estudo HTML, CSS, JavaScript, React e Next.js no EBAC e no Curso em Vídeo, já construí projetos como um catálogo de livros e uma lista de tarefas, e busco minha primeira vaga como desenvolvedora frontend."
+    },
+    {
+        "id": 2,
+        "titulo": "Meus projetos: o que construí até aqui",
+        "autor": "Karen Wang",
+        "data": "2026-12-10",
+        "conteudo": "Construí três projetos para praticar o que estudo. O primeiro é um portal de agência de viagens, feito com TypeScript, com página inicial e galeria de fotos, o segundo é um catálogo de livros em React e TypeScript, que usa a API CrudCrud para listar, cadastrar e remover livros, com os componentes BookList, BookForm e BookItem, o terceiro é uma lista de tarefas com Recoil. Todos foram desafiadores, porque eu ainda não tinha mexido em nada disso, e foi neles que mais aprendi."
+    },
+    {
+        "id": 3,
+        "titulo": "Tecnologias: o que estudo e uso hoje?",
+        "autor": "Karen Wang",
+        "data": "2026-12-10",
+        "conteudo": "Estou aprendendo desenvolvimento frontend e já pratiquei HTML, CSS, JavaScript, React e TypeScript em projetos próprios. Agora estudo Next.js, usando VS Code para escrever o código, Git e GitHub para guardar os projetos e npm para instalar as bibliotecas. Meu objetivo é ganhar confiança para escrever código com autonomia."
+    }
+]
