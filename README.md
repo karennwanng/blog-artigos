@@ -4,7 +4,7 @@ Blog pessoal em formato de currículo online, feito com Next.js (App Router). Ca
 
 ## Demonstração
 
-- Aplicação publicada: [adicionar o link do Vercel aqui]
+- Aplicação publicada: https://blog-artigos-ten.vercel.app/
 - Repositório: https://github.com/karennwanng/blog-artigos
 
 ## O que o projeto faz
